@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/product-details.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav class="product-details-navbar">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo2.png" alt="logo"></a>
+        </div>
+        <a href="index.html" class="home-link">Home</a>
+
+        <div class="product-details-search">
+            <input type="text" id="product-details-search-bar" placeholder="Search products...">
+        </div>
+        <div class="product-details-actions">
+            <a href="wish-list.html" class="action-link">♡</a>
+            <a href="cart.html" class="action-link">🛒</a>
+        </div>
+    </nav>
+
+    <nav class="fake-product-details-navbar"></nav>
+
+    <div id="product-details">
+        <div id="product-image">
+            <img src="" alt="">
+        </div>
+        <div id="product-detail">
+            <h2 id="product-title"></h2>
+            <p id="product-description"></p>
+            <p id="product-id"></p>
+            <p id="product-rating"></p>
+            <div id="price-container">
+                <p id="product-discount-percentage" class="price"></p>
+                <p id="product-price" class="price"></p>
+                <p id="final-price" class="price"></p>
+            </div>
+            <p id="return-policy"></p>
+            <div id="reviews-section"></div>
+            <div id="button-section">
+                <button id="favouriate-btn">Add to Favourite</button>
+                <button id="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./js/product-details.js"></script>
+</body>
+
+</html>

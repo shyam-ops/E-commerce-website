@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/purchase.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav class="purchase-navbar">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo2.png" alt="logo"></a>
+        </div>
+        <a href="index.html" class="home-link">Home</a>
+
+        <div class="purchase-search">
+            <input type="text" id="purchase-search-bar" placeholder="Search products...">
+        </div>
+        <div class="purchase-actions">
+            <a href="wish-list.html" class="action-link">♡</a>
+            <a href="cart.html" class="action-link">🛒</a>
+        </div>
+    </nav>
+    <nav class="fake-purchase-navbar"></nav>
+
+    <!-- Purchase container -->
+    <div id="purchase-container">
+        <div id="product-card-container"></div>
+        <div id="price-details-container">
+
+            <h2>Price Details</h2>
+
+            <p>Price</p>
+            <p id="total-price"></p>
+
+            <p>Discount</p>
+            <p id="discount"></p>
+
+            <p>Final Amount</p>
+            <p id="final-amount"></p>
+
+            <button id="proceed-btn">
+                Proceed to Payment
+            </button>
+
+            <!-- Confirm Order -->
+            <div id="payment-container" style="display: none;">
+
+                <h2>Payment Method</h2>
+
+                <label>
+                    <input type="radio" name="payment" value="101">
+                    Credit / Debit Card
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="102">
+                    UPI
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="103">
+                    Cash on Delivery
+                </label>
+
+                <div id="card-payment" style="display: none;">
+                    <input type="text" id="card-number" placeholder="Card Number">
+                    <input type="text" id="card-expiry" placeholder="MM/YY">
+                    <input type="password" id="card-cvv" placeholder="CVV">
+                </div>
+
+                <div id="upi-payment" style="display: none;">
+                    <input type="text" id="upi-id" placeholder="Enter UPI ID">
+                </div>
+
+                <button id="confirm-order-btn">
+                    Confirm Order
+                </button>
+            </div>
+        </div>
+
+    </div>
+    <!-- Confirned Order Container -->
+    <div id="order-confirmed-container" style="display: none;">
+
+        <h1>Order Confirmed</h1>
+        <p>Your order has been placed successfully.</p>
+        <p>Order ID: <span id="order-id"></span></p>
+        <button id="continue-shopping-btn">Continue Shopping</button>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./js/purchase.js"></script>
+</body>
+
+</html>

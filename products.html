@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav class="products-navbar">
+
+        <div class="logo">
+            <a href="index.html"><img src="images/logo2.png" alt="logo"></a>
+        </div>
+
+        <a href="index.html" class="home-link">Home</a>
+
+        <div class="products-search">
+            <input type="text" id="products-search-bar" placeholder="Search products...">
+        </div>
+
+        <div class="products-actions">
+            <a href="wish-list.html" class="action-link">♡</a>
+            <a href="cart.html" class="action-link">🛒</a>
+        </div>
+
+    </nav>
+
+    <nav class="fake-products-navbar"></nav>
+
+    <div id="search-product">
+        <aside class="filters">
+            <div class="filter-section">
+
+                <h3>Price Range</h3>
+
+                <label>
+                    <input type="radio" name="price" value="all" checked>
+                    All Prices
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="under-100">
+                    Under $100
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="100-500">
+                    $100 - $500
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="500-1000">
+                    $500 - $1000
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="above-1000">
+                    Above $1000
+                </label>
+
+                <h3>Rating</h3>
+
+                <label>
+                    <input type="checkbox" name="rating" value="4">
+                    ⭐ 4 & above
+                </label>
+
+                <label>
+                    <input type="checkbox" name="rating" value="3">
+                    ⭐ 3 & above
+                </label>
+
+                <label>
+                    <input type="checkbox" name="rating" value="2">
+                    ⭐ 2 & above
+                </label>
+
+                <h3>Sort By</h3>
+
+                <select id="sort-filter">
+
+                    <option value="default">
+                        Default
+                    </option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="rating-high">
+                        Rating: High to Low
+                    </option>
+                </select>
+            </div>
+        </aside>
+        <!-- ------------------------------------------------------------------------------------------- -->
+        <aside id="fake-filter-section">
+            <div class="filter-section">
+                <h3>Price Range</h3>
+
+                <label>
+                    <input type="radio" name="price" value="all" checked>
+                    All Prices
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="under-100">
+                    Under $100
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="100-500">
+                    $100 - $500
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="500-1000">
+                    $500 - $1000
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="above-1000">
+                    Above $1000
+                </label>
+
+                <h3>Rating</h3>
+
+                <label>
+                    <input type="radio" name="rating" value="4">
+                    ⭐ 4 & above
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="3">
+                    ⭐ 3 & above
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="2">
+                    ⭐ 2 & above
+                </label>
+
+                <h3>Sort By</h3>
+
+                <select id="sort-filter">
+
+                    <option value="default">
+                        Default
+                    </option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="rating-high">
+                        Rating: High to Low
+                    </option>
+                </select>
+            </div>
+        </aside>
+        <!-- ---------------------------------------------------------------------------- -->
+        <section class="products-section">
+            <div id="search-products-container">
+                <!-- js logic -->
+            </div>
+
+        </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./js/api.js"></script>
+</body>
+
+</html>

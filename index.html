@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo2.png" alt="logo"></a>
+        </div>
+        <a href="#hero">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+
+
+        <div class="search">
+            <input id="home-search-bar" type="text" placeholder="Search products...">
+        </div>
+
+        <div class="header-actions">
+            <a href="wish-list.html"><span>♡</span></a>
+            <a href="">Account</a>
+            <a href="cart.html"><span>🛒</span></a>
+        </div>
+
+    </nav>
+    <nav id="fake-nav">
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+
+        <div class="hero-content">
+
+            <p>EVERYDAY ESSENTIALS</p>
+
+            <h1>Upgrade Your Everyday Essentials</h1>
+
+            <p>Discover products you'll love at great prices.</p>
+
+            <button><a href="#products">Shop Now</a></button>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero-section.png" alt="">
+        </div>
+
+    </section>
+
+
+    <!-- SHOP BY CATEGORY -->
+    <section id="categories" class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+
+            <div class="category">
+                <span><img src="images/all.svg" alt=""></span>
+                <h3>For You</h3>
+            </div>
+
+            <div class="category">
+                <span><img src="images/beauty.svg" alt=""></span>
+                <h3>Beauty</h3>
+            </div>
+
+            <div class="category">
+                <span><img src="images/electronics.svg" alt=""></span>
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category">
+                <span><img src="images/fashion.svg" alt=""></span>
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category">
+                <span><img src="images/beauty.svg" alt=""></span>
+                <h3>Home</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section id="products" class="featured-products">
+
+        <h2>Featured Products</h2>
+
+        <p>Discover our popular products</p>
+
+        <!-- JavaScript logic for adding product-->
+        <div id="products-container">
+        </div>
+
+        <button id="featured-product-button">View More</button>
+
+    </section>
+
+
+    <!-- WHY SHOP WITH US -->
+    <section class="benefits">
+
+        <h2>Why Shop With Us?</h2>
+
+        <div class="benefits-container">
+
+            <div class="benefit">
+                <span>🚚</span>
+                <h3>Fast Shipping</h3>
+                <p>Quick delivery</p>
+            </div>
+
+            <div class="benefit">
+                <span>🔒</span>
+                <h3>Secure Shopping</h3>
+                <p>Safe checkout</p>
+            </div>
+
+            <div class="benefit">
+                <span>↩</span>
+                <h3>Easy Returns</h3>
+                <p>Simple returns</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-column">
+
+            <h3>MyStore</h3>
+            <p>Your everyday shopping destination.</p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Shop</h3>
+
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Beauty</a>
+            <a href="#categories">Fashion</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Support</h3>
+
+            <a href="#">Contact</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Follow Us</h3>
+
+            <a href="https://www.instagram.com/royalbrothersrentals/?hl=en" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/people/Royal-Brothers-Rentals/61592966856395/"
+                target="_blank">Facebook</a>
+
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./js/api.js"></script>
+</body>
+
+</html>
